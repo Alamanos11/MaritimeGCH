@@ -1,0 +1,6 @@
+ship_type,name,capacity_per_vessel,lifetime_yr,investment_cost_MEUR,energy_GJ_per_vessel_yr,mgo_share_of_fossil_energy,fuel_t_per_vessel_yr_2025
+C,Container,132647,20,100,144206.1,0.501,3468.7
+T,Tanker,102908,17,80,171791.4,0.4849,4135.8
+B,Bulk carrier,64496,22,60,193977.0,0.4867,4669.4
+G,General cargo,6072,18,30,160698.6,0.4838,3869.0
+O,Other / passenger,2737,37,50,100128.4,0.5566,2401.4

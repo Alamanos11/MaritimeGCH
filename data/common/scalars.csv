@@ -1,0 +1,16 @@
+parameter,value,unit,notes
+base_year,2020,yr,"initial fleet year (warm-up 2020-2024, reporting 2025-2050)"
+start_year,2025,yr,first reporting year; fuel/energy and regulation modelled from here
+end_year,2050,yr,
+first_capable_year,2025,yr,newbuilds delivered from this year are alternative-fuel capable
+fueleu_reference_gCO2e_per_MJ,91.16,gCO2e/MJ,FuelEU Maritime reference value (2020 fleet average)
+fueleu_penalty_EUR_per_t_VLSFOeq,2400,EUR/t,FuelEU remedial penalty per tonne VLSFO-equivalent energy deficit
+vlsfo_lcv_MJ_per_t,41000,MJ/t,used to convert the penalty to EUR per tCO2e of deficit (~642 EUR/tCO2e)
+eu_scope_share,1.0,-,share of fleet energy/emissions in EU ETS and FuelEU scope (1.0 = upper-bound exposure)
+charter_capital_premium,0.25,-,charter-in / life-extension cost = opex + (1+premium) x capex/lifetime per vessel-yr
+charter_max_share,0.5,-,max charter-in vessels as share of required vessels
+discount_rate_objective,0.0,-,"discount rate in the objective (0 = undiscounted, constant 2025 EUR)"
+npv_rates,0.04;0.08,-,discount rates for ex-post NPV reporting (base year 2025)
+compliance_penalty_EUR_per_tCO2e,100000,EUR/tCO2e,elastic penalty on FuelEU deficit in compliance-constrained runs
+unmet_penalty_MEUR_per_vessel_yr,1000000,MEUR,safety slack on transport demand (must be zero in valid runs)
+warmup_charter_cost_multiplier,5,-,"charter-in cost multiplier in the 2021-2024 warm-up, so that history is met with own newbuilds wherever yard capacity allows"

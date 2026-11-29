@@ -1,0 +1,34 @@
+scenario,category,objective,demand,tech,transition,fuel_price,ets_price,ets_mode,cap_index,fueleu_mode,biofuel,description
+base,Reference,cost,SSP2,none,moderate,base,mod,full,,penalty,base,No efficiency technology; moderate fuel transition; SSP2; ETS priced on all covered emissions; FuelEU penalty; drop-in biofuel up to 5%/10% of energy
+techcomb,Technology (central),cost,SSP2,comb,moderate,base,mod,full,,penalty,base,Central decarbonisation scenario: five mature efficiency measures combined (energy use 70% of baseline)
+tech_eng_opt,Technology,cost,SSP2,eng_opt,moderate,base,mod,full,,penalty,base,Engine power optimisation alone
+tech_route_opt,Technology,cost,SSP2,route_opt,moderate,base,mod,full,,penalty,base,Route optimisation alone
+tech_port_call,Technology,cost,SSP2,port_call,moderate,base,mod,full,,penalty,base,Port-call optimisation alone
+tech_propul,Technology,cost,SSP2,propul,moderate,base,mod,full,,penalty,base,Propulsion system improvements alone
+tech_hull,Technology,cost,SSP2,hull,moderate,base,mod,full,,penalty,base,Hull cleaning and maintenance alone
+tech_ccs,Technology,cost,SSP2,ccs,moderate,base,mod,full,,penalty,base,On-board post-combustion carbon capture (78% capture rate)
+fuel_cons_fast,Fuel transition,cost,SSP2,none,fast,base,mod,full,,penalty,base,Fast deployment ceilings for alternative fuels
+fuel_cons_slow,Fuel transition,cost,SSP2,none,slow,base,mod,full,,penalty,base,Slow deployment ceilings for alternative fuels
+bau_fuel_meoh,Fuel transition,cost,SSP2,none,meoh,base,mod,full,,penalty,base,Methanol-oriented deployment ceilings
+bau_fuel_h2,Fuel transition,cost,SSP2,none,h2,base,mod,full,,penalty,base,Hydrogen-oriented deployment ceilings
+bau_ssp1,Demand,cost,SSP1,none,moderate,base,mod,full,,penalty,base,Low shipping demand growth (SSP1)
+bau_ssp5,Demand,cost,SSP5,none,moderate,base,mod,full,,penalty,base,High shipping demand growth (SSP5)
+ets_price_no,Carbon pricing,cost,SSP2,none,moderate,base,no,full,,penalty,base,No ETS price (FuelEU still applies)
+ets_price_strict,Carbon pricing,cost,SSP2,none,moderate,base,strict,full,,penalty,base,Strict (high) ETS price trajectory
+no_policy,Carbon pricing,cost,SSP2,none,moderate,base,no,off,,off,base,No ETS and no FuelEU (pure cost minimisation reference)
+fueleu_off,Carbon pricing,cost,SSP2,none,moderate,base,mod,full,,off,base,EU ETS only (moderate price); FuelEU Maritime not applied
+co2_cap_fueleu,Cap design (illustrative),cost,SSP2,none,moderate,base,mod,cap,fueleu_derived,penalty,base,Hypothetical absolute cap derived from the FuelEU schedule; only emissions above the cap are priced
+co2_cap_pess,Cap design (illustrative),cost,SSP2,none,moderate,base,mod,cap,pess,penalty,base,Hypothetical absolute cap: pessimistic (slower) tightening
+co2_cap_opt,Cap design (illustrative),cost,SSP2,none,moderate,base,mod,cap,opt,penalty,base,Hypothetical absolute cap: optimistic (faster) tightening
+fuel_cost_low,Fuel prices,cost,SSP2,none,moderate,low,mod,full,,penalty,base,Low fuel price trajectory
+fuel_cost_high,Fuel prices,cost,SSP2,none,moderate,high,mod,full,,penalty,base,High fuel price trajectory
+bio_none,Biofuel availability,cost,SSP2,none,moderate,base,mod,full,,penalty,none,No drop-in biofuel available
+bio_high,Biofuel availability,cost,SSP2,none,moderate,base,mod,full,,penalty,high,Higher drop-in biofuel availability (5% to 20% of energy by 2040)
+base_emismin,Optimisation frame,emissions,SSP2,none,moderate,base,mod,full,,penalty,base,"Emission minimisation (cumulative WtW GHG), base inputs; ties broken by least cost"
+base_compliance,Optimisation frame,cost,SSP2,none,moderate,base,mod,full,,hard,base,Compliance-constrained: FuelEU GHG-intensity limit imposed as a hard constraint (residual deficit reported if infeasible)
+techcomb_emismin,Optimisation frame,emissions,SSP2,comb,moderate,base,mod,full,,penalty,base,Emission minimisation on the central scenario
+techcomb_compliance,Optimisation frame,cost,SSP2,comb,moderate,base,mod,full,,hard,base,Compliance-constrained on the central scenario
+maxamb,Optimisation frame,cost,SSP2,comb,fast,base,mod,full,,penalty,base,Maximum ambition with mature measures: combined technologies + fast fuel transition (cost minimisation)
+maxamb_emismin,Optimisation frame,emissions,SSP2,comb,fast,base,mod,full,,penalty,base,Maximum ambition: emission minimisation
+maxamb_compliance,Optimisation frame,cost,SSP2,comb,fast,base,mod,full,,hard,base,Maximum ambition: compliance-constrained
+slow_compliance,Optimisation frame,cost,SSP2,none,slow,base,mod,full,,hard,base,Compliance-constrained with slow deployment ceilings (residual deficit reported if infeasible)
