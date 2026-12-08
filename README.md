@@ -32,8 +32,4 @@ Tested with Python 3.13 and PuLP 2.9 (CBC solver included).
 ## Reference
 
 Nisiforou, O., Alamanos, A., Koundouri, P. The implementation gap: What two EU fleets reveal about scaling
-maritime decarbonization under IMO and EU climate policy. *Marine Policy* (under review).
-
-## Acknowledgement
-
-We thank Mihalis M. Golias (Cyprus University of Technology) for his useful feedback on the model formulation.
+maritime decarbonization under IMO and EU climate policy.
